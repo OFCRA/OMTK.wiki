@@ -53,4 +53,8 @@ Supprimer le répertoire (vide) _mission_pack-master/_
 ["Cantine", 2, "AREA", "zone_cantine" DIFF, 1] call addObjective;
 ["Station radar", 1, "DESTRUCTION", "id_de_l'objet", "BLUEFOR"] call addObjective;
 ["Vol de la cle", 1, "ACTION",  "FIRST", "id_de_l'objet", "Voler la cle usb"] call addObjective;
+
+duration="2h"
+reminders = ["1h", "30m", "10m", "3m", "1m", "30s", "10s"]
+
 ```
