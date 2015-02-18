@@ -16,11 +16,11 @@ Ce module est paramétrable dans le fichier __.\init.sqf__ de la mission, en dé
 ...
 ```
 
-La liste des paramètres définit complètement l'objectif, en lui donnant un nom, un nombre de points associés, le ou les camps pour qui l'objectif est valide, le type d'objectif (defense de zone, survivants, actions...) ainsi que des paramètres qui sont propres à chaque type.
+La liste des paramètres définit complètement l'objectif, en lui donnant un nom, un nombre de points associés, le ou les camps pour qui l'objectif est valide, le type d'objectif (défense de zone, survivants, actions...) ainsi que des paramètres qui sont propres à chaque type.
 
 Ainsi, les paramètres seront:
 ```
-[ "nom_objectif", nb_points, "camp_concerné",  "type", parametres_specifiques_lies_au_type ] 
+[ "nom_objectif", nb_points, "camp_concerné",  "type", paramètres_spécifiques_liés_au_type ] 
 ```
 Avec: 
 
@@ -28,6 +28,8 @@ Avec:
 * nb_points: un nombre (entier) qui permet de donner des importances différentes aux différents objectifs si ils sont plusieurs
 * "camp_concerné": valeur parmi {"BLUEFOR"|"REDFOR"|"BLUEFOR_REDFOR"}, qui définit le camp qui peut empocher les points. Ex: avec un objectif "BLUEFOR" de destruction de station radar, si REDFOR la détruit au lieu de la défendre, les points partent chez BLUEFOR. Si le camp concerné est "BLUEFOR_REDFOR", c'est le camp qui réussit l'objectif qui empoche les points (objectif commun, typiquement une zone de cap).
 * "type": valeur parmi {"CAPTURE"|"DESTRUCTION"|"ACTION"|"SURVIVOR"}, les différents types d'objectifs sont vus en détails dans la section suivante.
+* paramètres_spécifiques_liés_au_type: liste de paramètres qui dépendent du type d'objectif
+
 
 # Types d'objectifs
 ## CAPTURE
