@@ -43,3 +43,8 @@ SNIPER |USA (Army - Woodland)\Sniper<br/>USA (Army - Desert)\Sniper<br/>NATO\Sni
 GROUND CREW |USA (Army - Woodland)\Crew<br/>USA (Army - Woodland)\Crew (Combat)<br/>USA (Army - Woodland)\Driver<br/>USA (Army - Desert)\Crew<br/>USA (Army - Desert)\Crew (Combat)<br/>USA (Army - Desert)\Driver<br/>NATO\Crewman|Russia (MSV)\Crew<br/>Russia (MSV)\Crew (Armored)<br/>Russia (MSV)\Crew (Combat)<br/>Russia (MSV)\Crew Commander<br/>Russia (MSV)\Driver<br/>Russia (MSV)\Driver (Armored)<br/>Russia (VDV)\Crew<br/>Russia (VDV)\Crew (Armored)<br/>Russia (VDV)\Crew (Combat)<br/>Russia (VDV)\Crew Commander<br/>Russia (VDV)\Driver<br/>Russia (VDV)\Driver (Armored)<br/>CSAT\Crewman
 AIR CREW |USA (Army - Woodland)\Helicopter Crew<br/>USA (Army - Woodland)\Helicopter Pilot<br/>USA (Army - Desert)\Helicopter Crew<br/>USA (Army - Desert)\Helicopter Pilot<br/>NATO\Helicopter Crew<br/>NATO\Helicopter Pilot<br/>NATO\Pilot|Russia (VVS - Grey)\Pilot<br/>Russia (VVS - Grey)\Pilot (Combat Helicopter)<br/>Russia (VVS - Grey)\Pilot (Transport)<br/>CSAT\Helicopter Crew<br/>CSAT\Helicopter Pilot<br/>CSAT\Pilot
 EXPLOSIVE SPECIALIST |NATO\Explosive Specialist<br/>FIA\Explosive Specialist|CSAT\Explosive Specialist
+
+# ERREURS
+
+Si jamais la mission contient des classes d'unités que le module ne connait pas, un message apparaît dans la log:
+![error_msg](https://github.com/OFCRA/mission_pack/blob/master/ofcra/wiki/img/gears_infantry_error.png)
