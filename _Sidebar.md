@@ -1,5 +1,5 @@
 # Modules
-[[difficulty_check|Module difficulty_check]]
+[[difficulty_check|Module difficulty_check]] \
 
 [[IA_skills|Module IA_skills]]    
 [[gears_infantry|Module gears_infantry]] 
