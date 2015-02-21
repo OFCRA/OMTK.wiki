@@ -6,3 +6,29 @@
 * comportement par défaut: voir les équipements définis par défaut dans les fichiers __ofcra\gears_infantry\bluefor.sqf__ et __ofcra\gears_infantry\redfor.sqf__
 
 # Paramètres
+
+Les équipements sont directement modifiables dans les fichiers de définition, et sont issues du [mod RHS](http://www.rhsmods.org/).
+Le principe est qu'il y a des classes OFCRA ; les équipements de ces classes sont définis dans les fichiers du module. Pour utiliser ces classes OFCRA, il faut utiliser les classes correspondantes listées dans le tableau ci-dessous lors de l'ajout des unités dans l'éditeur.
+
+![Factions](https://raw.githubusercontent.com/OFCRA/mission_pack/master/ofcra/wiki/img/factions.png)
+
+Exemple: à la classe _OFCRA medic_ du camp REDFOR correspondent les unités d'infanterie suivantes:
+
+* Russia (MSV)\Medic
+* Russia (VDV)\Medic
+* CSAT\Combat Life Saver
+
+N'importe laquelle de ces 3 unités sera considérée comme de la classe _OFCRA medic_, et sera ainsi équipée avec le mod RHS selon la configuration de la classe définie dans la fichier __ofcra\gears_infantry\redfor.sqf__
+
+
+Cela permet de réaliser des missions avec les unités originales d'Arma3, et de la rendre compatible OFCRA dynamiquement.
+
+# Tableau de correspondance Classes/Unités
+
+CLASSES OFCRA | UNITÉS ARMA3 BLUEFOR | UNITÉS ARMA3 REDFOR
+------------- | -------------------- | --------------------
+CDC ||
+CDG ||
+CDE ||
+MEDIC | USA (Army - Woodland)<br/>USA (Army - Desert)<br/>NATO\Combat Life Saver<br/>FIA\Combat Life Saver| Russia (MSV)\Medic<br/>Russia (VDV)\Medic<br/>CSAT\Combat Life Saver  
+
