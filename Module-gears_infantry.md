@@ -27,8 +27,8 @@ Cela permet de réaliser des missions avec les unités originales d'Arma3, et de
 
 CLASSES OFCRA | UNITÉS ARMA3 BLUEFOR | UNITÉS ARMA3 REDFOR
 ------------- | -------------------- | --------------------
-CDC ||
-CDG ||
-CDE ||
+CDC | NATO\Officer<br/>FIA\Officer | Russia (MSV)\Officer<br/>Russia (MSV)\Officer (Armored)<br/>Russia (VDV)\Officer<br/>Russia (VDV)\Officer (Armored)<br/>CSAT\Officer<br/>
+CDG |USA (Army - Woodland)\Team Leader<br/>USA (Army - Desert)\Team Leader<br/>NATO\Team Leader<br/>FIA\Team Leader|Russia (MSV)\Sergeant<br/>Russia (VDV)\Sergeant<br/>CSAT\Team Leader
+CDE |USA (Army - Woodland)\Squad Leader<br/>USA (Army - Desert)\Squad Leader<br/>NATO\Squad Leader<br/>FIA\Squad Leader|Russia (MSV)\Junior Sergeant<br/>Russia (VDV)\Junior Sergeant<br/>CSAT\Squad Leader
 MEDIC | USA (Army - Woodland)<br/>USA (Army - Desert)<br/>NATO\Combat Life Saver<br/>FIA\Combat Life Saver| Russia (MSV)\Medic<br/>Russia (VDV)\Medic<br/>CSAT\Combat Life Saver  
 
