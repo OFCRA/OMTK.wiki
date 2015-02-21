@@ -32,4 +32,4 @@ CDG |USA (Army - Woodland)\Team Leader<br/>USA (Army - Desert)\Team Leader<br/>N
 CDE |USA (Army - Woodland)\Squad Leader<br/>USA (Army - Desert)\Squad Leader<br/>NATO\Squad Leader<br/>FIA\Squad Leader|Russia (MSV)\Junior Sergeant<br/>Russia (VDV)\Junior Sergeant<br/>CSAT\Squad Leader
 MEDIC | USA (Army - Woodland)\medic<br/>USA (Army - Desert)\medic<br/>NATO\Combat Life Saver<br/>FIA\Combat Life Saver| Russia (MSV)\Medic<br/>Russia (VDV)\Medic<br/>CSAT\Combat Life Saver
 GRENADIER |USA (Army - Woodland)\Grenadier<br/>USA (Army - Desert)\Grenadier<br/>NATO\Grenadier<br/>FIA\Grenadier|Russia (MSV)\Grenadier<br/>Russia (MSV)\Grenadier (RPG-7V2)<br/>Russia (VDV)\Grenadier<br/>Russia (VDV)\Grenadier (RPG-7V2)<br/>CSAT\Grenadier
-
+AUTO-RIFLEMAN |USA (Army - Woodland)\Autorifleman<br/>USA (Army - Woodland)\Machine Gunner<br/>USA (Army - Desert)\Autorifleman<br/>USA (Army - Desert)\Machine Gunner<br/>NATO\Autorifleman<br/>FIA\Autorifleman |Russia (MSV)\Machine Gunner<br/>Russia (VDV)\Machine Gunner<br/>CSAT\Autorifleman
