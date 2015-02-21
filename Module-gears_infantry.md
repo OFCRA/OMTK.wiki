@@ -47,4 +47,5 @@ EXPLOSIVE SPECIALIST |NATO\Explosive Specialist<br/>FIA\Explosive Specialist|CSA
 # ERREURS
 
 Si jamais la mission contient des classes d'unités que le module ne connait pas, un message apparaît dans la log:
+
 ![error_msg](https://github.com/OFCRA/mission_pack/blob/master/ofcra/wiki/img/gears_infantry_error.png)
