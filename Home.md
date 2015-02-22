@@ -1,16 +1,16 @@
-Bienvenue sur le wiki mission_pack !
+Bienvenue sur le wiki mission_toolkit !
 
 Vous trouverez ici toutes les infos nécessaires pour l'utiliser et le personnaliser.
 
 #Objectif
 
-Le mission_pack sert à l'élaboration de missions pour les activités de l'OFCRA: initialement fait pour les mission officielles, le mission_pack peut servir de base pour toute autre mission de type PvP publiques, Coop' ou autres trainings.
+Le mission_toolkit sert à l'élaboration de missions pour les activités de l'OFCRA: initialement fait pour les mission officielles, le mission_toolkit peut servir de base pour toute autre mission de type PvP publiques, Coop' ou autres trainings.
 
 Il ajoute des fonctionnalités nécéssaires à toute mission officielle tout en vous permettant d'en ajouter d'autres, certaines sont d'ailleurs configurables.
 
 # Fonctionnalités fournies
 
-Le mission_pack est constitué de différents modules indépendants les uns des autres, chacun fournissant un type de fonctionnalité:
+Le mission_toolkit est constitué de différents modules indépendants les uns des autres, chacun fournissant un type de fonctionnalité:
 
 * gears_infantry: définit automatiquement les équipements de tous les joueurs humains de la mission, en fonction de leur camp (BLUEFOR/REDFOR) et de leur classe (CDE, medic, grenadier, etc...)
 * gears_vehicules: définit automatiquement les équipements des véhicules, notamment le contenu de leur cargo.
@@ -27,10 +27,10 @@ Le mission_pack est constitué de différents modules indépendants les uns des 
 
 ##2. Ajouter le mission_pack
 
-4. Dans le répertoire de votre mission (_ex: Documents/Arma3/missions/maMission/_), dézipper le fichier disponible ici: [mission_pack-master.zip](https://codeload.github.com/OFCRA/mission_pack/zip/master)
-5. Dans votre répertoire de mission, déplacer tout le contenu du répertoire __mission_pack-master__ dans le répertoire parent. Le répertoire de mission contient donc:
+4. Dans le répertoire de votre mission (_ex: Documents/Arma3/missions/maMission/_), dézipper le fichier disponible ici: [mission_toolkit-master.zip](https://codeload.github.com/OFCRA/mission_pack/zip/master)
+5. Dans votre répertoire de mission, déplacer tout le contenu du répertoire __mission_toolkit-master__ dans le répertoire parent. Le répertoire de mission contient donc:
 
-* mission_pack-master/
+* mission_toolkit-master/
 * ofcra/
 * description.ext
 * init.sqf
@@ -38,7 +38,7 @@ Le mission_pack est constitué de différents modules indépendants les uns des 
 * mission.sqm
 * README.md
 
-Supprimer le répertoire (vide) _mission_pack-master/_
+Supprimer le répertoire (vide) _mission_toolkit-master/_
 
 ## 3. Éditer la mission
 
