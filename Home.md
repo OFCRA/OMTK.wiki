@@ -27,7 +27,7 @@ Le mission_toolkit est constitué de différents modules indépendants les uns d
 
 ##2. Ajouter le mission_pack
 
-4. Dans le répertoire de votre mission (_ex: Documents/Arma3/missions/maMission/_), dézipper le fichier disponible ici: [mission_toolkit-master.zip](https://codeload.github.com/OFCRA/mission_pack/zip/master)
+4. Dans le répertoire de votre mission (_ex: Documents/Arma3/missions/maMission/_), dézipper le fichier disponible ici: [mission_toolkit-master.zip](https://codeload.github.com/OFCRA/mission_toolkit/zip/master)
 5. Dans votre répertoire de mission, déplacer tout le contenu du répertoire __mission_toolkit-master__ dans le répertoire parent. Le répertoire de mission contient donc:
 
 * mission_toolkit-master/
