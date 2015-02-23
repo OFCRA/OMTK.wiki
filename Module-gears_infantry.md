@@ -21,7 +21,7 @@ Exemple: à la classe _OFCRA medic_ du camp REDFOR correspondent les unités d'i
 N'importe laquelle de ces 3 unités sera considérée comme de la classe _OFCRA medic_, et sera ainsi équipée avec le mod RHS selon la configuration de la classe définie dans la fichier __ofcra\gears_infantry\redfor.sqf__
 
 
-Cela permet de réaliser des missions avec les unités originales d'Arma3, et de la rendre compatible OFCRA dynamiquement.
+Cela permet de réaliser des missions avec les unités originales d'Arma3, et de les rendre compatible OFCRA dynamiquement.
 
 # Tableau de correspondance Classes/Unités
 
