@@ -10,9 +10,9 @@
 Ce module est paramétrable dans le fichier __.\init.sqf__ de la mission, en définissant un ou plusieurs objectifs avec la syntaxe suivante:
 
 ```
-[ parametres ] call addObjective; // 1er objectif 
-[ parametres ] call addObjective; // 2eme objectif
-[ parametres ] call addObjective; // 3eme objectif
+[ parametres ] call ofcra_fn_add_objective; // 1er objectif 
+[ parametres ] call ofcra_fn_add_objective; // 2eme objectif
+[ parametres ] call ofcra_fn_add_objective; // 3eme objectif
 ...
 ```
 
@@ -48,9 +48,9 @@ Il y a 3 paramètres spécifiques: [..., "nom_zone","mode", nb_valeur]
 ### Exemples
 
 ```
-[ "Centre de Commandement", 3, "REDFOR", "CAPTURE", "centre_commandement", "DIFF", 1] call addObjective; 
-[ "Zone de crash", 1, "BLUEFOR_REDFOR", "CAPTURE", "helico_crash_zone", "DIFF", 3] call addObjective;
-[ "Armurerie", 3, "BLUEFOR", "CAPTURE", "weapons_building", "NUM", 2] call addObjective;
+[ "Centre de Commandement", 3, "REDFOR", "CAPTURE", "centre_commandement", "DIFF", 1] call ofcra_fn_add_objective; 
+[ "Zone de crash", 1, "BLUEFOR_REDFOR", "CAPTURE", "helico_crash_zone", "DIFF", 3] call ofcra_fn_add_objective;
+[ "Armurerie", 3, "BLUEFOR", "CAPTURE", "weapons_building", "NUM", 2] call ofcra_fn_add_objective;
 ```
 
 Ci-dessus 3 objectifs:
@@ -72,8 +72,8 @@ Il y a 1 seul paramètre spécifique: [..., "nom_objet"]
 ### Exemples
 
 ```
-[ "Station radar", 2, "BLUEFOR", "DESTRUCTION", "radar01"] call addObjective; 
-[ "Armurerie", 1, "BLUEFOR_REDFOR", "DESTRUCTION", "456218547"] call addObjective;
+[ "Station radar", 2, "BLUEFOR", "DESTRUCTION", "radar01"] call ofcra_fn_add_objective; 
+[ "Armurerie", 1, "BLUEFOR_REDFOR", "DESTRUCTION", "456218547"] call ofcra_fn_add_objective;
 ```
 
 Ci-dessus 2 objectifs:
@@ -95,7 +95,7 @@ Il y a 2 paramètres spécifiques: [..., "nom_objet", "nom_action1"]
 ### Exemples
 
 ```
-[ "Détruire les données", 5, "BLUEFOR_REDFOR", "ACTION", "ordi_portable", "Détruire le disque"] call addObjective;
+[ "Détruire les données", 5, "BLUEFOR_REDFOR", "ACTION", "ordi_portable", "Détruire le disque"] call ofcra_fn_add_objective;
 ```
 
 Ci-dessus 1 objectif:
@@ -120,7 +120,7 @@ Il y a 4 paramètres spécifiques: [..., "nom_objet", "nom_action1", "nom_action
 ### Exemples
 
 ```
-[ "Alimentation électrique", 3, "BLUEFOR_REDFOR", "TRIGGER", "4567815433435", "Couper le réseau", "Rétablir le réseau", "BLUEFOR"] call addObjective;
+[ "Alimentation électrique", 3, "BLUEFOR_REDFOR", "TRIGGER", "4567815433435", "Couper le réseau", "Rétablir le réseau", "BLUEFOR"] call ofcra_fn_add_objective;
 ```
 
 Ci-dessus 1 objectifs:
@@ -141,8 +141,8 @@ Il y a 2 paramètres spécifiques: [..., "mode", nb_valeur]
 ### Exemples
 
 ```
-[ "Survivants", 1, "REDFOR", "SURVIVOR", "NUM", 1] call addObjective; 
-[ "Rescapés", 1, "BLUEFOR_REDFOR", "SURVIVOR", "DIFF", 2] call addObjective;
+[ "Survivants", 1, "REDFOR", "SURVIVOR", "NUM", 1] call ofcra_fn_add_objective; 
+[ "Rescapés", 1, "BLUEFOR_REDFOR", "SURVIVOR", "DIFF", 2] call ofcra_fn_add_objective;
 ```
 
 Ci-dessus 2 objectifs:
