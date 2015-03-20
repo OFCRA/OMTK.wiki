@@ -12,7 +12,7 @@ Le principe est qu'il y a des classes OFCRA ; les équipements de ces classes so
 
 ![Factions](https://raw.githubusercontent.com/OFCRA/mission_pack/master/ofcra/wiki/img/factions.png)
 
-Exemple: à la classe _OFCRA rifleman_ du camp BLUEFOR correspondent les unités d'infanterie suivantes:
+Exemple: à la classe _OFCRA rifleman_ du camp BLUEFOR correspondent les unités d'infanterie suivantes (_format = FACTION\CLASS\UNIT_):
 
 * NATO\Men\Rifleman
 * NATO\Men\Rifleman (Light)
