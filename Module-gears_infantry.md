@@ -12,13 +12,13 @@ Le principe est qu'il y a des classes OFCRA ; les équipements de ces classes so
 
 ![Factions](https://raw.githubusercontent.com/OFCRA/mission_pack/master/ofcra/wiki/img/factions.png)
 
-Exemple: à la classe _OFCRA medic_ du camp REDFOR correspondent les unités d'infanterie suivantes:
+Exemple: à la classe _OFCRA rifleman_ du camp BLUEFOR correspondent les unités d'infanterie suivantes:
 
-* Russia (MSV)\Medic
-* Russia (VDV)\Medic
-* CSAT\Combat Life Saver
+* NATO\Men\Rifleman
+* NATO\Men\Rifleman (Light)
+* NATO\Men\Rifleman (Unarmed)
 
-N'importe laquelle de ces 3 unités sera considérée comme de la classe _OFCRA medic_, et sera ainsi équipée avec le mod RHS selon la configuration de la classe définie dans la fichier __ofcra\gears_infantry\redfor.sqf__
+N'importe laquelle de ces 3 unités sera considérée comme de la classe _OFCRA rifleman_, et sera ainsi équipée avec le mod RHS selon la configuration de la classe définie dans la fichier __ofcra\gears_infantry\bluefor.sqf__
 
 
 Cela permet de réaliser des missions avec les unités originales d'Arma3, et de les rendre compatible OFCRA dynamiquement.
@@ -27,27 +27,28 @@ Cela permet de réaliser des missions avec les unités originales d'Arma3, et de
 
 CLASSES OFCRA | UNITÉS ARMA3 BLUEFOR | UNITÉS ARMA3 REDFOR
 ------------- | -------------------- | --------------------
-CDC | NATO\Officer<br/>FIA\Officer | Russia (MSV)\Officer<br/>Russia (MSV)\Officer (Armored)<br/>Russia (VDV)\Officer<br/>Russia (VDV)\Officer (Armored)<br/>CSAT\Officer<br/>
-CDG |USA (Army - Woodland)\Team Leader<br/>USA (Army - Desert)\Team Leader<br/>NATO\Team Leader<br/>FIA\Team Leader|Russia (MSV)\Sergeant<br/>Russia (VDV)\Sergeant<br/>CSAT\Team Leader
-CDE |USA (Army - Woodland)\Squad Leader<br/>USA (Army - Desert)\Squad Leader<br/>NATO\Squad Leader<br/>FIA\Squad Leader|Russia (MSV)\Junior Sergeant<br/>Russia (VDV)\Junior Sergeant<br/>CSAT\Squad Leader
-MEDIC | USA (Army - Woodland)\medic<br/>USA (Army - Desert)\medic<br/>NATO\Combat Life Saver<br/>FIA\Combat Life Saver| Russia (MSV)\Medic<br/>Russia (VDV)\Medic<br/>CSAT\Combat Life Saver
-GRENADIER |USA (Army - Woodland)\Grenadier<br/>USA (Army - Desert)\Grenadier<br/>NATO\Grenadier<br/>FIA\Grenadier|Russia (MSV)\Grenadier<br/>Russia (MSV)\Grenadier (RPG-7V2)<br/>Russia (VDV)\Grenadier<br/>Russia (VDV)\Grenadier (RPG-7V2)<br/>CSAT\Grenadier
-GRENADIER ASSISTANT | NATO\Ammo Bearer<br/>FIA\Ammo Bearer|Russia (MSV)\Grenadier Assistant<br/>Russia (VDV)\Grenadier Assistant<br/>CSAT\Ammo Bearer
-AUTO-RIFLEMAN |USA (Army - Woodland)\Autorifleman<br/>USA (Army - Desert)\Autorifleman<br/>NATO\Autorifleman<br/>FIA\Autorifleman |CSAT\Autorifleman
-AUTO-RIFLEMAN ASSISTANT|USA (Army - Woodland)\Automatic Rifleman Ass. (M249)<br/>USA (Army - Desert)\Automatic Rifleman Ass. (M249)<br/>NATO\Asst. Autorifleman|CSAT\Assit. Autorifleman
-GUNNER |USA (Army - Woodland)\Machine Gunner<br/>USA (Army - Desert)\Machine Gunner|Russia (MSV)\Machine Gunner<br/>Russia (VDV)\Machine Gunner
-GUNNER ASSISTANT|USA (Army - Woodland)\Machine Gunner Assistant<br/>USA (Army - Desert)\Machine Gunner Assistant|Russia (MSV)\Machine Gunner Assistant<br/>Russia (VDV)\Machine Gunner Assistant
-ANTI-TANK |USA (Army - Woodland)\AT Specialist (Javelin)<br/>USA (Army - Desert)\AT Specialist (Javelin)<br/>NATO\Missile Specialist (AT)| CSAT\Missile Specialist (AT)
-ANTI-TANK ASSISTANT|NATO\Asst. Missile Specialist (AT)|CSAT\Missile Specialist (AT)
-ANTI-TANK LIGHT|NATO\Rifleman (AT)<br/>FIA\Rifleman (AT)| Russia (MSV)\Rifleman (RPG-26)<br/>Russia (MSV)\Rifleman (RShG-2)<br/>Russia (VDV)\Rifleman (RPG-26)<br/>Russia (VDV)\Rifleman (RShG-2)
-RIFLEMAN |USA (Army - Woodland)\Rifleman<br/>USA (Army - Woodland)\Rifleman (Light)<br/>USA (Army - Woodland)\Rifleman (M136)<br/>USA (Army - Woodland)\Rifleman (M16)<br/>USA (Army - Desert)\Rifleman<br/>USA (Army - Desert)\Rifleman (Light)<br/>USA (Army - Desert)\Rifleman (M136)<br/>USA (Army - Desert)\Rifleman (M16)<br/>NATO\Rifleman<br/>NATO\Rifleman (Light)<br/>NATO\Rifleman (Unarmed)<br/>FIA\Rifleman<br/>FIA\Rifleman (Light)<br/>FIA\Rifleman (Unarmed)|Russia (MSV)\Rifleman<br/>Russia (VDV)\Rifleman<br/>CSAT\Rifleman<br/>CSAT\Rifleman (Light)<br/>CSAT\Rifleman (Unarmed)
-MARKSMAN |USA (Army - Woodland)\Marksman<br/>USA (Army - Desert)\Marksman<br/>NATO\Marksman<br/>FIA\Marksman|Russia (MSV)\Marksman<br/>Russia (VDV)\Marksman<br/>CSAT\Marksman
-SNIPER |USA (Army - Woodland)\Sniper<br/>USA (Army - Desert)\Sniper<br/>NATO\Sniper|CSAT\Sniper
-DRIVER |USA (Army - Woodland)\Driver<br/>USA (Army - Desert)\Driver|Russia (MSV)\Driver<br/>Russia (MSV)\Driver (Armored)<br/>Russia (VDV)\Driver<br/>Russia (VDV)\Driver (Armored)
-GROUND CREW |USA (Army - Woodland)\Crew<br/>USA (Army - Woodland)\Crew (Combat)<br/>USA (Army - Desert)\Crew<br/>USA (Army - Desert)\Crew (Combat)<br/>NATO\Crewman|Russia (MSV)\Crew<br/>Russia (MSV)\Crew (Armored)<br/>Russia (MSV)\Crew (Combat)<br/>Russia (MSV)\Crew Commander<br/>Russia (MSV)\Driver<br/>Russia (VDV)\Crew<br/>Russia (VDV)\Crew (Armored)<br/>Russia (VDV)\Crew (Combat)<br/>Russia (VDV)\Crew Commander<br/>CSAT\Crewman
-PILOT | USA (Army - Woodland)\Helicopter Pilot<br/>USA (Army - Desert)\Helicopter Pilot<br/>NATO\Helicopter Pilot<br/>NATO\Pilot|Russia (VVS - Grey)\Pilot<br/>Russia (VVS - Grey)\Pilot (Combat Helicopter)<br/>Russia (VVS - Grey)\Pilot (Transport)<br/>CSAT\Helicopter Pilot<br/>CSAT\Pilot
-AIR CREW |USA (Army - Woodland)\Helicopter Crew<br/>USA (Army - Desert)\Helicopter Crew<br/>NATO\Helicopter Crew<br/>|CSAT\Helicopter Crew
-EXPLOSIVE SPECIALIST |NATO\Explosive Specialist<br/>FIA\Explosive Specialist|CSAT\Explosive Specialist
+CDC | NATO\Men\Officer<br/>FIA\Officer | CSAT\Men\Officer<br/>
+CDG | NATO\Men\Team Leader<br/>FIA\Men\Team Leader | CSAT\Men\Team Leader
+CDE | NATO\Men\Squad Leader<br/>FIA\Men\Squad Leader | CSAT\Men\Squad Leader
+MEDIC | NATO\Combat Life Saver<br/>FIA\Combat Life Saver| CSAT\Combat Life Saver
+GRENADIER | NATO\Men\Grenadier<br/>FIA\Men\Grenadier | CSAT\Men\Grenadier
+GRENADIER ASSISTANT | NATO\Men\Ammo Bearer<br/>FIA\Men\Ammo Bearer | CSAT\Men\Ammo Bearer
+AUTO-RIFLEMAN | NATO\Men\Autorifleman<br/>FIA\Men\Autorifleman | CSAT\Men\Autorifleman
+AUTO-RIFLEMAN ASSISTANT| NATO\Men (Support)\Asst. Autorifleman | CSAT\Men (Support)\Assit. Autorifleman
+GUNNER | NATO\Men (Support)\Gunner (GMG)<br/>NATO\Men (Support)\Gunner (HMG)<br/>NATO\Men (Support)\Gunner (Mk6) | CSAT\Men (Support)\Gunner (GMG)<br/>CSAT\Men (Support)\Gunner (HMG)<br/>CSAT\Men (Support)\Gunner (Mk6)
+GUNNER ASSISTANT| NATO\Men (Support)\Asst. Gunner (HMG/GMG)<br/>NATO\Men (Support)\Asst. Gunner (Mk6) | CSAT\Men (Support)\Asst. Gunner (HMG/GMG)<br/>CSAT\Men (Support)\Asst. Gunner (Mk6)
+ANTI-TANK | NATO\Men\Missile Specialist (AT)| CSAT\Men\Missile Specialist (AT)
+ANTI-TANK ASSISTANT | NATO\Men (Support)\Asst. Missile Specialist (AT)| CSAT\Men (Support)\Missile Specialist (AT)
+ANTI-TANK LIGHT | NATO\Men\Rifleman (AT)<br/>FIA\Men\Rifleman (AT)| CSAT\Men\Rifleman (AT)
+MARKSMAN | NATO\Men\Marksman<br/>FIA\Men\Marksman | CSAT\Men\Marksman
+SNIPER | NATO\Men (Sniper)\Sniper | CSAT\Men (Sniper)\Sniper
+SPOTTER | NATO\Men (Sniper)\Spotter | CSAT\Men (Sniper)\Spotter
+DRIVER | NATO\Men\UAV Operator | CSAT\Men\UAV Operator
+GROUND CREW | NATO\Men\Crewman | CSAT\Men\Crewman
+PILOT | NATO\Men\Helicopter Pilot<br/>NATO\Men\Pilot | CSAT\Men\Helicopter Pilot<br/>CSAT\Men\Pilot
+AIR CREW | NATO\Men\Helicopter Crew | CSAT\Men\Helicopter Crew
+EXPLOSIVE SPECIALIST | NATO\Men\Explosive Specialist<br/>FIA\Men\Explosive Specialist | CSAT\Men\Explosive Specialist
+RIFLEMAN | NATO\Men\Rifleman<br/>NATO\Men\Rifleman (Light)<br/>NATO\Men\Rifleman (Unarmed)<br/>FIA\Men\Rifleman<br/>FIA\Men\Rifleman (Light)<br/>FIA\Men\Rifleman (Unarmed)|CSAT\Men\Rifleman<br/>CSAT\Men\Rifleman (Light)<br/>CSAT\Men\Rifleman (Unarmed)
 
 # ERREURS
 
