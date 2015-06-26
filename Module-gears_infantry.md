@@ -28,8 +28,8 @@ Cela permet de réaliser des missions avec les unités originales d'Arma3, et de
 CLASSES OFCRA | UNITÉS ARMA3 BLUEFOR | UNITÉS ARMA3 REDFOR
 ------------- | -------------------- | --------------------
 CDC | NATO\Men\Officer<br/>FIA\Officer | CSAT\Men\Officer<br/>
-CDG | NATO\Men\Team Leader<br/>FIA\Men\Team Leader | CSAT\Men\Team Leader
-CDE | NATO\Men\Squad Leader<br/>FIA\Men\Squad Leader | CSAT\Men\Squad Leader
+CDG | NATO\Men\Squad Leader<br/>FIA\Men\Squad Leader | CSAT\Men\Squad Leader
+CDE | NATO\Men\Team Leader<br/>FIA\Men\Team Leader | CSAT\Men\Team Leader
 MEDIC | NATO\Combat Life Saver<br/>FIA\Combat Life Saver| CSAT\Combat Life Saver
 GRENADIER | NATO\Men\Grenadier<br/>FIA\Men\Grenadier | CSAT\Men\Grenadier
 GRENADIER ASSISTANT | NATO\Men\Ammo Bearer<br/>FIA\Men\Ammo Bearer | CSAT\Men\Ammo Bearer
