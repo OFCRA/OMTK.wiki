@@ -1,7 +1,7 @@
 # Modules
 [[difficulty_check|Module difficulty_check]]<br/>
 [[IA_skills|Module IA_skills]]<br/>
-[[gears_infantry|Module gears_infantry]]<br/>
-[[gears_vehicules|Module gears_vehicules]]<br/>
+[[infantry_loadouts|Module gears_infantry]]<br/>
+[[vehicules_cargos|Module vehicules_cargos]]<br/>
 [[objective_setter|Module objective_setter]]<br/>
 [[time_line|Module time_line]]<br/>
