@@ -1,60 +1,60 @@
-Bienvenue sur le wiki mission_toolkit !
+#Bienvenue sur le wiki mission_toolkit !
 
 Vous trouverez ici toutes les infos nécessaires pour l'utiliser et le personnaliser.
 
-#Objectif
+##Objectif
 
 Le mission_toolkit sert à l'élaboration de missions pour les activités de l'OFCRA: initialement fait pour les mission officielles, le mission_toolkit peut servir de base pour toute autre mission de type PvP publiques, Coop' ou autres trainings.
 
-Il ajoute des fonctionnalités nécéssaires à toute mission officielle tout en vous permettant d'en ajouter d'autres, certaines sont d'ailleurs configurables.
+Il ajoute des fonctionnalités nécessaires à toute mission officielle tout en vous permettant d'en ajouter d'autres, certaines sont d'ailleurs configurables.
 
-# Fonctionnalités fournies
+## Fonctionnalités fournies
 
 Le mission_toolkit est constitué de différents modules indépendants les uns des autres, chacun fournissant un type de fonctionnalité:
 
-* gears_infantry: définit automatiquement les équipements de tous les joueurs humains de la mission, en fonction de leur camp (BLUEFOR/REDFOR) et de leur classe (CDE, medic, grenadier, etc...)
-* gears_vehicules: définit automatiquement les équipements des véhicules, notamment le contenu de leur cargo.
-* IA_skills: re-définit les capacités des unités IA, afin de revoir à la baisse leur distance de détection etc...
-* objective_setter: définit un ou plusieurs objectifs de mission, avec un nombre de points, etc.. ainsi que le tableau final des scores.
+* IA_skill: configure les capacités de l'IA (vers le bas)
+* difficulty_check: lève une alerte si la mission n'a pas été lancée en difficulté _elite_
+* infantry_loadouts: équipe tous les slots automatiquement (exceptions possibles)
+* kill_logger: logs tous les hits de la partie dans le fichier RPT du serveur
+* radio_lock: empêche la récupération de radios ennemies
+* radio_settings: configure les fréquences des radios TFAR
+* score_board: temps limite de mission avec lancement automatique du tableau des scores
+* objectives_setter: permet de définir les objectifs de la mission, avec notamment le tableau des scores final affichant le status des joueurs et les résultats des différents objectifs définis.
+* test_mode: permet de lancer le serveur en mode test, pour tester les connexions des joueurs, en désactivant la fin de partie et en rendant les slots immortels
+* vehicles_cargos: charge les cargos de tous les types de v&eacute;hicules automatiquement
+* warm_up: permet de d&eacute;finir une plage de connexion 2 min. avec impossibilité de bouger
 
-# Comment l'utiliser dans vos missions
+## Comment l'utiliser dans vos missions
 
-##1. Créer une mission vide 
+###1. Créer une mission vide 
 
-1. Lancer Arma3 avec les modules officiels à jour, plus éventuellement les modules additionnels requis par la mission (l'utilisation de ArmaSync est fortement recommandée)
-2. Lancer l'éditeur sur la carte souhaitée
-3. Enregistrer votre mission vide
+* 1.1  Lancer Arma3 avec les modules officiels à jour, plus éventuellement les modules additionnels requis par la mission (l'utilisation de Arma3Sync est __fortement__ recommandée)
+* 1.2. Lancer l'éditeur sur la carte souhaitée
+* 1.3. Enregistrer votre mission vide
 
-##2. Ajouter le mission_toolkit
+###2. Ajouter le mission_toolkit
 
-4. Dans le répertoire de votre mission (_ex: Documents/Arma3/missions/maMission/_), dézipper le fichier disponible ici: [mission_toolkit-master.zip](https://codeload.github.com/OFCRA/mission_toolkit/zip/master)
-5. Dans votre répertoire de mission, déplacer tout le contenu du répertoire __mission_toolkit-master__ dans le répertoire parent. Le répertoire de mission contient donc:
+* 2.1. Dans le répertoire de votre mission (_ex: Documents/Arma3/missions/maMission/_), dézipper le fichier disponible ici: [mission_toolkit-master.zip](https://codeload.github.com/OFCRA/mission_toolkit/zip/master)
+* 2.2. Dans votre répertoire de mission, déplacer tout le contenu du répertoire __mission_toolkit-master__ dans le répertoire parent. Le répertoire de mission contient donc:
 
-* mission_toolkit-master/
-* ofcra/
-* description.ext
-* init.sqf
-* LICENSE
-* mission.sqm
-* README.md
+ - mission_toolkit-master/
+ - ofcra/
+ - description.ext
+ - init.sqf
+ - LICENSE
+ -  mission.sqm
+ - README.md
 
-Supprimer le répertoire (vide) _mission_toolkit-master/_
+* 2.3. Supprimer le répertoire (vide) _mission_toolkit-master/_
 
-## 3. Éditer la mission
+###3. Éditer la mission
 
-6. Placer les OB sur la carte ainsi que les zones ou autres objets servant aux objectifs et au scénario
+* 3.1. Placer les OB sur la carte ainsi que les zones ou autres objets servant aux objectifs et au scénario
 
-## 4. Paramétrer le mission_pack 
+###4. Paramétrer le mission_toolkit
+* 4.1. Modifier le fichier _Documents/Arma3/missions/maMission/description.ext_ en mettant le nom de votre mission dans le champ __onLoadName__
+* 4.2. Définir les loadouts à utiliser pour les camps, la durée de mission et les objectifs dans le fichier _Documents/Arma3/missions/maMission/init.sqf_ (consulter la documentation sur les modules  pour plus d'information)
 
-7. Modifier le fichier _Documents/Arma3/missions/maMission/description.ext_ en mettant le nom de votre mission dans le champ __onLoadName__
-8. Définir la durée de mission et les objectifs dans le fichier _Documents/Arma3/missions/maMission/init.sqf_ tel que l'example ci-dessous (consulter le module objective_setter pour plus d'information):
-
-```
-["Cantine", 2, "AREA", "zone_cantine" DIFF, 1] call addObjective;
-["Station radar", 1, "DESTRUCTION", "id_de_l'objet", "BLUEFOR"] call addObjective;
-["Vol de la cle", 1, "ACTION",  "FIRST", "id_de_l'objet", "Voler la cle usb"] call addObjective;
-
-duration="2h"
-reminders = ["1h", "30m", "10m", "3m", "1m", "30s", "10s"]
-
-```
+###5. Consommer !
+* 5.1. tester les objectifs, vérifier l'absence d'erreur dans le fichier RPT
+* 5.2. exporter la mission en tant que mission Multi-Player et valider en mode serveur
