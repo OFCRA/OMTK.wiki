@@ -3,7 +3,7 @@
 # Modules
 [[IA_skills|Module IA_skills]]<br/>
 [[difficulty_check|Module difficulty_check]]<br/>
-[[infantry_loadouts|Module infantry_skills]]<br/>
+[[infantry_loadouts|Module infantry_loadouts]]<br/>
 [[kill_logger|Module kill_logger]]<br/>
 [[radio_lock|Module radio_lock]]<br/>
 [[radio_settings|Module radio_settings]]<br/>
