@@ -1,33 +1,49 @@
 # Fiche du module
 
-* nom/répertoire: objective_setter
-* objectif: définir les objectifs de missions, qui sont évalués à la fin de mission
+* nom/répertoire: score_board
+* objectif: définir les objectifs de missions, qui sont évalués dans le tableau des scores lancé en fin de partie
 * paramétrable: oui
-* comportement par défaut: ne définit aucun objectif
+* comportement par défaut: ne définit aucun objectif, et affiche au bout de 2h de jeu la liste des survivants des 2 camps.
 
 # Paramètres
 
 Ce module est paramétrable dans le fichier __.\init.sqf__ de la mission, en définissant un ou plusieurs objectifs avec la syntaxe suivante:
 
+## Durée de la mission
+On peut définir à la seconde prêt la durée de la mission (utile pour tester les objectifs et vérifier les points inscrits au tableau des scores en lançant le tableau des scores au bout de 20s de partie, par exemple)
+Le format est: [heures, minutes, secondes] ex: [1,30,15] pour une durée d' 1h30min15s
+
 ```
-[ parametres ] call ofcra_fn_add_objective; // 1er objectif 
-[ parametres ] call ofcra_fn_add_objective; // 2eme objectif
-[ parametres ] call ofcra_fn_add_objective; // 3eme objectif
-...
+OFCRA_SC_DUREE_MISSION = [2, 0, 0]; // indique ici 2h de mission, valeur par défaut
 ```
 
-La liste des paramètres définit complètement l'objectif, en lui donnant un nom, un nombre de points associés, le ou les camps pour qui l'objectif est valide, le type d'objectif (défense de zone, survivants, actions...) ainsi que des paramètres qui sont propres à chaque type.
+## Définition des objectifs
+
+Le tableau des scores va analyser le résultat des différents objectifs et calculer automatiquement les points. Ces objectifs sont expliqués plus en détails dans les section suivante, mais en voici un exemple:
+
+```
+OFCRA_SC_LISTE_OBJECTIFS = [
+	[5, "BLUEFOR+REDFOR", "DANS_ZONE", "Capture de Bagango", "cap_area", ["DIFF", 1]],
+	[3, "BLUEFOR", "ACTION", "Donner le code", "diego", 0, {[] call doNothing;}],
+	[3, "REDFOR", "DESTRUCTION", "Destruction du poste avance",["LISTE",[564914,564908,564909,564911]]],
+	[2, "BLUEFOR+REDFOR", "SURVIE", "Davantage de survivants", ["DIFF", 1]]
+];
+```
+__IMPORTANT__ on voit que chaque objectif se termine par une ',', sauf le dernier !!!
+
+Chaque ligne du tableau définit complètement un objectif, en lui donnant un nom, un nombre de points associés, le ou les camps pour qui l'objectif est valide, le type d'objectif (défense de zone, survivants, actions...) ainsi que des paramètres qui sont propres à chaque type.
 
 Ainsi, les paramètres seront:
 ```
-[ "nom_objectif", nb_points, "camp_concerné",  "type", paramètres_spécifiques_liés_au_type ] 
+[nb_points, "camp_concerné",  "type", "nom_objectif", paramètres_spécifiques_liés_au_type ] 
 ```
+
 Avec: 
 
-* "nom_objectif": le nom de l'objectif qui apparaîtra sur le tableau des scores en fin de partie
 * nb_points: un nombre (entier) qui permet de donner des importances différentes aux différents objectifs si ils sont plusieurs
 * "camp_concerné": valeur parmi {"BLUEFOR"|"REDFOR"|"BLUEFOR_REDFOR"}, qui définit le camp qui peut empocher les points. Ex: avec un objectif "BLUEFOR" de destruction de station radar, si REDFOR la détruit au lieu de la défendre, les points partent chez BLUEFOR. Si le camp concerné est "BLUEFOR_REDFOR", c'est le camp qui réussit l'objectif qui empoche les points (objectif commun, typiquement une zone de cap).
-* "type": valeur parmi {"CAPTURE"|"DESTRUCTION"|"ACTION"|"SURVIVOR"}, les différents types d'objectifs sont vus en détails dans la section suivante.
+* "nom_objectif": le nom de l'objectif qui apparaîtra sur le tableau des scores en fin de partie (ne pas mettre d'accents ou caractères spéciaux)
+* "type": valeur parmi {"CAPTURE"|"SURVIE"|"DESTRUCTION"|"ACTION"|"FLAG"}, les différents types d'objectifs sont vus en détails dans la section suivante.
 * paramètres_spécifiques_liés_au_type: liste de paramètres qui dépendent du type d'objectif
 
 
@@ -149,10 +165,6 @@ Ci-dessus 2 objectifs:
 * "Survivants" peut rapporter 1 pt au camp REDFOR si au moins 1 unité est survivante à la fin de la mission
 * "Rescapés" peut rapporter 1 pt au camp qui aura au moins 2 unités survivantes de plus par rapport à l'autre camp à la fin de la mission. 
 
-
-# Fichiers
-
-__to_do__
 
 
 
