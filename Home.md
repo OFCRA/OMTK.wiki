@@ -1,4 +1,4 @@
-#Bienvenue sur le wiki mission_toolkit !
+#Bienvenue sur le wiki du mission_toolkit !
 
 Vous trouverez ici toutes les infos nécessaires pour l'utiliser et le personnaliser.
 
