@@ -14,7 +14,7 @@ Le mission_toolkit est constitué de différents modules indépendants les uns d
 
 * [[IA_skills|Module IA_skills]]: configure les capacités de l'IA (vers le bas)
 * [[difficulty_check|Module difficulty_check]]: lève une alerte si la mission n'a pas été lancée en difficulté _elite_
-* [[infantry_loadouts|Module infantry_skills]]: équipe tous les slots automatiquement (exceptions possibles)
+* [[infantry_loadouts|Module infantry_loadouts]]: équipe tous les slots automatiquement (exceptions possibles)
 * [[kill_logger|Module kill_logger]]: logs tous les hits de la partie dans le fichier RPT du serveur
 * [[radio_lock|Module radio_lock]]: empêche la récupération de radios ennemies
 * [[radio_settings|Module radio_settings]]: _[en dev]_ configure les fréquences des radios TFAR
