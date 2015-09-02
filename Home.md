@@ -12,16 +12,16 @@ Il ajoute des fonctionnalités nécessaires à toute mission officielle tout en 
 
 Le mission_toolkit est constitué de différents modules indépendants les uns des autres, chacun fournissant un type de fonctionnalité:
 
-* [[IA_skills|mod-IA_skills]]: configure les capacités de l'IA (vers le bas)
-* [[difficulty_check|mod-difficulty_check]]: lève une alerte si la mission n'a pas été lancée en difficulté _elite_
-* [[infantry_loadouts|mod-infantry_skills]]: équipe tous les slots automatiquement (exceptions possibles)
-* [[kill_logger|mod-kill_logger]]: logs tous les hits de la partie dans le fichier RPT du serveur
-* [[radio_lock|mod-radio_lock]]: empêche la récupération de radios ennemies
-* [[radio_settings|mod-radio_settings]]: _[en dev]_ configure les fréquences des radios TFAR
-* [[score_board|mod-score_board]]: permet de définir les objectifs de la mission, avec notamment le tableau des scores final affichant le status des joueurs et les résultats des différents objectifs définis.
-* [[test_mode|mod-test_mode]]: permet de lancer le serveur en mode test, pour tester les connexions des joueurs, en désactivant la fin de partie et en rendant les slots immortels
-* [[vehicles_cargos|mod-vehicles_cargos]]: charge les cargos de tous les types de v&eacute;hicules automatiquement
-* [[warm_up|mod-warm_up]]: _[en dev]_ permet de d&eacute;finir une plage de connexion 2 min. avec impossibilité de bouger
+* [[IA_skills|Module IA_skills]]: configure les capacités de l'IA (vers le bas)
+* [[difficulty_check|Module check]]: lève une alerte si la mission n'a pas été lancée en difficulté _elite_
+* [[infantry_loadouts|Module infantry_skills]]: équipe tous les slots automatiquement (exceptions possibles)
+* [[kill_logger|Module kill_logger]]: logs tous les hits de la partie dans le fichier RPT du serveur
+* [[radio_lock|Module radio_lock]]: empêche la récupération de radios ennemies
+* [[radio_settings|Module radio_settings]]: _[en dev]_ configure les fréquences des radios TFAR
+* [[score_board|Module score_board]]: permet de définir les objectifs de la mission, avec notamment le tableau des scores final affichant le status des joueurs et les résultats des différents objectifs définis.
+* [[test_mode|Module test_mode]]: permet de lancer le serveur en mode test, pour tester les connexions des joueurs, en désactivant la fin de partie et en rendant les slots immortels
+* [[vehicles_cargos|Module vehicles_cargos]]: charge les cargos de tous les types de v&eacute;hicules automatiquement
+* [[warm_up|Module warm_up]]: _[en dev]_ permet de d&eacute;finir une plage de connexion 2 min. avec impossibilité de bouger
 
 ## Comment l'utiliser dans vos missions
 
