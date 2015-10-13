@@ -29,11 +29,11 @@ Le mission_toolkit est constitué de différents modules indépendants les uns d
 
 * 1.1  Lancer Arma3 avec les modules officiels à jour, plus éventuellement les modules additionnels requis par la mission (l'utilisation de Arma3Sync est __fortement__ recommandée)
 * 1.2. Lancer l'éditeur sur la carte souhaitée
-* 1.3. Enregistrer votre mission vide
+* 1.3. Enregistrer votre mission vide (_ex: MaMission_)
 
 ###2. Ajouter le mission_toolkit
 
-* 2.1. Dans le répertoire de votre mission (_ex: Documents/Arma3/missions/maMission/_), dézipper le fichier disponible ici: [mission_toolkit-master.zip](https://codeload.github.com/OFCRA/mission_toolkit/zip/master)
+* 2.1. Dans le répertoire de votre mission (_ex: Documents/Arma3/missions/MaMission/_), dézipper le fichier disponible ici: [mission_toolkit-master.zip](https://codeload.github.com/OFCRA/mission_toolkit/zip/master)
 * 2.2. Dans votre répertoire de mission, déplacer tout le contenu du répertoire __mission_toolkit-master__ dans le répertoire parent. Le répertoire de mission contient donc:
 
  - mission_toolkit-master/
@@ -44,16 +44,16 @@ Le mission_toolkit est constitué de différents modules indépendants les uns d
  -  mission.sqm
  - README.md
 
-* 2.3. Supprimer le répertoire (vide) _mission_toolkit-master/_
+* 2.3. Supprimer le répertoire (devenu vide) _mission_toolkit-master/_
 
 ###3. Éditer la mission
 
 * 3.1. Placer les OB sur la carte ainsi que les zones ou autres objets servant aux objectifs et au scénario
 
 ###4. Paramétrer le mission_toolkit
-* 4.1. Modifier le fichier _Documents/Arma3/missions/maMission/description.ext_ en mettant le nom de votre mission dans le champ __onLoadName__
-* 4.2. Définir les loadouts à utiliser pour les camps, la durée de mission et les objectifs dans le fichier _Documents/Arma3/missions/maMission/init.sqf_ (consulter la documentation sur les modules  pour plus d'information)
+* 4.1. Modifier le fichier _Documents/Arma3/missions/MaMission/description.ext_ en mettant le nom de votre mission dans le champ __onLoadName__
+* 4.2. Définir les loadouts à utiliser pour les camps, la durée de mission et les objectifs dans le fichier _Documents/Arma3/missions/MaMission/init.sqf_ (consulter la documentation sur les modules  pour plus d'information)
 
-###5. Consommer !
+###5. Jouer !
 * 5.1. tester les objectifs, vérifier l'absence d'erreur dans le fichier RPT
 * 5.2. exporter la mission en tant que mission Multi-Player et valider en mode serveur
