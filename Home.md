@@ -53,6 +53,7 @@ Le mission_toolkit est constitué de différents modules indépendants les uns d
 ###4. Paramétrer le mission_toolkit
 * 4.1. Modifier le fichier _Documents/Arma3/missions/MaMission/description.ext_ en mettant le nom de votre mission dans le champ __onLoadName__
 * 4.2. Définir les loadouts à utiliser pour les camps, la durée de mission et les objectifs dans le fichier _Documents/Arma3/missions/MaMission/init.sqf_ (consulter la documentation sur les modules  pour plus d'information)
+* 4.3. Désactiver les modules dont vous n'avez pas besoin en commentant la ligne correspondante dans le fichier _Documents/Arma3/missions/MaMission/ofcra/ofcra.sqf (les modules sont désactivables également par les paramètres de mission accessible depuis le lobby)
 
 ###5. Jouer !
 * 5.1. tester les objectifs, vérifier l'absence d'erreur dans le fichier RPT
