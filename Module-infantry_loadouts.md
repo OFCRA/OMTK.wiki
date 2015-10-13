@@ -1,11 +1,24 @@
 # Fiche du module
 
 * nom/répertoire: infantry_loadouts
-* objectif: équiper automatiquement les slots des unités humaines en fonction de la classe et du camp
+* objectif: équiper automatiquement les slots des unités humaines en fonction de la classe et du camp ; il y a les classes OFCRA (CDG, Grenadier etc...) qui sont différentes des classes d'Arma3 pour certaines (Grenadier existe, mais pas CdC par exemple). Ce module définit à la fois les correspondances de classes d'Arma3 et les classes OFCRA, et comment sont équipées chacune des classes OFCRA.
 * paramétrable: oui
-* comportement par défaut: voir les équipements définis par défaut dans les fichiers __ofcra\gears_infantry\bluefor.sqf__ et __ofcra\gears_infantry\redfor.sqf__
+* comportement par défaut: voir les équipements définis dans les répertoires __ofcra\infantry_loadouts\gears\__ et __ofcra\infantry_loadouts\weapons\__
 
 # Paramètres
+
+Il y a 8 paramètres à définir dans le fichier __init.sqf__:
+
+* __OFCRA_GI_UNITES_CIBLES__ = "HUMAINS+IA"; // parmi {HUMAINS+IA|HUMAINS} définit si seuls les humains doivent être équipés par le mission_toolkit, ou bien les IA également.
+* __OFCRA_GI_LISTE_INFANTERIE_EXCEPTIONS__ = []; // tableau de noms d'unités entre-guillemets à ne pas équiper, ex: ["nom1", "nom2"] définit une liste d’unité a ne pas équiper.
+* __OFCRA_GI_ARMES_BLUEFOR__ = "us_army";
+* __OFCRA_GI_TENUES_BLUEFOR__ = "us_ocp";
+* __OFCRA_GI_ARMES_REDFOR__ = "ru_army";
+* __OFCRA_GI_TENUES_REDFOR__ = "ru_emr_spetnaz";
+* __OFCRA_GI_ARMES_INDEP__ = "fr_army";
+* __OFCRA_GI_TENUES_INDEP__ = "fr_daguet3";
+
+# Explications détaillées 
 
 Les équipements sont directement modifiables dans les fichiers de définition, et sont issues du [mod RHS](http://www.rhsmods.org/).
 Le principe est qu'il y a des classes OFCRA ; les équipements de ces classes sont définis dans les fichiers du module. Pour utiliser ces classes OFCRA, il faut utiliser les classes correspondantes listées dans le tableau ci-dessous lors de l'ajout des unités dans l'éditeur.
@@ -18,8 +31,14 @@ Exemple: à la classe _OFCRA rifleman_ du camp BLUEFOR correspondent les unités
 * NATO\Men\Rifleman (Light)
 * NATO\Men\Rifleman (Unarmed)
 
-N'importe laquelle de ces 3 unités sera considérée comme de la classe _OFCRA rifleman_, et sera ainsi équipée avec le mod RHS selon la configuration de la classe définie dans la fichier __ofcra\gears_infantry\bluefor.sqf__
+N'importe laquelle de ces 3 unités sera considérée comme de la classe _OFCRA rifleman_, et sera ainsi équipée avec le mod RHS. La définition des classes OFCRA sont dans les fichiers:
 
+__ofcra\infantry_loadouts\bluefor_classes.sqf__
+__ofcra\infantry_loadouts\redfor_classes.sqf__
+
+A chaque classe OFCRA est associée une ou plusieurs classes Arma3.
+
+L’équipement des 
 
 Cela permet de réaliser des missions avec les unités originales d'Arma3, et de les rendre compatible OFCRA dynamiquement.
 
@@ -49,6 +68,10 @@ PILOT | NATO\Men\Helicopter Pilot<br/>NATO\Men\Pilot | CSAT\Men\Helicopter Pilot
 AIR CREW | NATO\Men\Helicopter Crew | CSAT\Men\Helicopter Crew
 EXPLOSIVE SPECIALIST | NATO\Men\Explosive Specialist<br/>FIA\Men\Explosive Specialist | CSAT\Men\Explosive Specialist
 RIFLEMAN | NATO\Men\Rifleman<br/>NATO\Men\Rifleman (Light)<br/>NATO\Men\Rifleman (Unarmed)<br/>FIA\Men\Rifleman<br/>FIA\Men\Rifleman (Light)<br/>FIA\Men\Rifleman (Unarmed)|CSAT\Men\Rifleman<br/>CSAT\Men\Rifleman (Light)<br/>CSAT\Men\Rifleman (Unarmed)
+
+Les fichiers 
+
+____
 
 # ERREURS
 
